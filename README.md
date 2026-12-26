@@ -1,6 +1,6 @@
-# Stockwise AI — Inventory Demand Forecasting & Waste Reduction
+# Stockwise AI — Inventory Management, Demand Forecasting & Waste Reduction
 
-Stockwise AI is a connected React and FastAPI application for inventory operations. It combines live stock and sales data, explainable demand forecasts, expiry and waste prediction, approval-gated reordering, purchase orders, supplier tracking, and a grounded conversational decision assistant.
+Stockwise AI is an inventory management application built with React, FastAPI, and PostgreSQL. It combines live stock and sales tracking, explainable demand forecasting, expiry and waste prediction, approval-gated reordering, purchase orders, supplier management, and a grounded conversational decision assistant.
 
 ## Architecture
 
