@@ -1,6 +1,14 @@
-# Stockwise AI — Inventory Demand Forecasting & Waste Reduction
+# Stockwise AI — Inventory Management, Demand Forecasting & Waste Reduction
 
-Stockwise AI is a connected React and FastAPI application for inventory operations. It combines live stock and sales data, explainable demand forecasts, expiry and waste prediction, approval-gated reordering, purchase orders, supplier tracking, and a grounded conversational decision assistant.
+Stockwise AI is an inventory management application built with React, FastAPI, and PostgreSQL. It combines live stock and sales tracking, explainable demand forecasting, expiry and waste prediction, approval-gated reordering, purchase orders, supplier management, and a grounded conversational decision assistant.
+
+**Deployed app:** [ai-inventory-prediction.netlify.app](https://ai-inventory-prediction.netlify.app)
+
+## Project context
+
+Stockwise is built to help small and mid-sized inventory businesses bring day-to-day stock operations and planning into one application. Teams can manage products, suppliers, sales, stock movements, and purchase orders; review demand forecasts and expiry/waste signals; and examine reorder recommendations before an authorized user approves an action. Forecasts are evaluated chronologically, and the interface surfaces data-readiness and cold-start limitations rather than treating every prediction as certain.
+
+The application also includes receipt intake with human review, multi-tenant business data, role-based permissions, an audit trail, and an assistant that uses live tools for quantitative responses and cited knowledge content for policy/help answers. The deployed link is the frontend entry point; availability of the API, database, demo credentials, and individual features depends on the active deployment configuration.
 
 ## Architecture
 
